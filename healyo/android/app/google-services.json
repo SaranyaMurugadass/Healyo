@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "663236239624",
+    "project_id": "healyo-fc99e",
+    "storage_bucket": "healyo-fc99e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663236239624:android:199d1e74c487e4cdbe4cbd",
+        "android_client_info": {
+          "package_name": "com.example.healyo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBa_CRD7IbDhfH2chm9cfFYkxTyy4PBSZM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
